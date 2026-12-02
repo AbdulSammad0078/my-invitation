@@ -1,116 +1,185 @@
 <!DOCTYPE html>
-<html lang="ur">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Abdul Sammad & Qazi | Shadi Invitation</title>
-<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Great+Vibes&family=Poppins:wght@300;400;600;700&family=Gulzar&display=swap" rel="stylesheet">
+<title>Abdul Sammad & Qazi | Wedding Invitation</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Amiri:wght@700&family=Poppins:wght@400;600;700&family=Gulzar&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Poppins',sans-serif;background:#0a1f15;color:#fff;text-align:center;overflow-x:hidden}
-.gold{color:#f5d67b}
-.hero{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:25px;background:linear-gradient(180deg,#0a2e1f 0%,#123f2a 45%,#0a1f15 100%);position:relative}
-.hero:before{content:"✦ ✦ ✦";position:absolute;top:20px;letter-spacing:15px;color:#d4af37;opacity:.6}
-.hero h1{font-family:'Great Vibes',cursive;font-size:72px;color:#f5d67b;line-height:1.05;text-shadow:0 4px 20px rgba(0,0,0,.5)}
-.hero h2{font-family:'Amiri',serif;font-size:34px;margin:12px 0}
-.hero .date-box{background:rgba(212,175,55,.15);border:1px solid #d4af37;padding:12px 22px;border-radius:30px;margin-top:18px;font-weight:600}
-.btn{background:linear-gradient(45deg,#f5d67b,#d4af37);color:#000;padding:15px 32px;border-radius:30px;border:none;font-weight:700;font-size:16px;margin-top:22px;cursor:pointer;box-shadow:0 8px 25px rgba(212,175,55,.4)}
-.section{padding:30px 18px}
-.card{background:linear-gradient(145deg,#ffffff,#fff8e1);color:#222;margin:18px auto;max-width:520px;border-radius:24px;padding:26px;text-align:center;box-shadow:0 12px 30px rgba(0,0,0,.35);border:2px solid #d4af37}
-.card h3{color:#8a6d00;font-size:24px;font-family:'Amiri',serif}
-.card p{margin:9px 0;line-height:1.7;font-size:15px}
-.badge{display:inline-block;background:#0f2a1d;color:#f5d67b;padding:6px 16px;border-radius:20px;font-size:12px;letter-spacing:1px;margin-bottom:10px}
-.loc-btn{display:block;background:linear-gradient(45deg,#0f2a1d,#1a4a33);color:#fff !important;text-decoration:none;padding:14px;border-radius:15px;margin-top:14px;font-weight:600;font-size:15px;border:1px solid #d4af37}
-.loc-btn span{color:#f5d67b}
-.count{display:flex;justify-content:center;gap:10px;margin:20px 0}
-.count div{background:linear-gradient(145deg,#fff,#ffe9a8);color:#000;padding:16px 5px;border-radius:16px;min-width:72px;box-shadow:0 6px 15px rgba(0,0,0,.3);border:1px solid #d4af37}
-.count b{font-size:26px;display:block;color:#8a6d00}
-input,textarea{width:100%;padding:13px;margin:8px 0;border-radius:12px;border:1px solid #e0c97a;background:#fffdf5}
-.footer{padding:30px;font-size:13px;opacity:.85}
-img{width:100%;border-radius:16px;margin-top:12px;border:2px solid #d4af37}
-.urdu{font-family:'Gulzar','Amiri',serif;font-size:22px;line-height:1.9}
+body{font-family:'Poppins',sans-serif;background:#1a0530;overflow:hidden;height:100vh}
+.top-bar{text-align:center;color:#ffd700;padding:10px;font-size:12px;letter-spacing:2px;background:#1a0530;text-shadow:0 0 10px #ffd700}
+.slider{position:relative;width:100%;height:calc(100vh - 95px);overflow:hidden}
+.slides{display:flex;height:100%;transition:transform .6s cubic-bezier(.7,0,.3,1)}
+.slide{min-width:100%;height:100%;padding:15px;position:relative;display:flex;align-items:center;justify-content:center;overflow-y:auto}
+.card{width:100%;max-width:420px;min-height:88%;background:linear-gradient(160deg,#fff5f8,#fff0d6,#e8fff5);border-radius:24px;padding:30px 20px 22px;text-align:center;position:relative;box-shadow:0 15px 40px rgba(0,0,0,.5);border:3px solid #ff9ec6;overflow:hidden;transition:box-shadow .5s}
+.card.glow{box-shadow:0 0 40px #ffd700,0 0 80px #ff4081 !important;border-color:#ffd700}
+.card:before,.card:after{content:"🌸";position:absolute;font-size:36px;z-index:2}
+.card:before{top:3px;left:6px}.card:after{top:3px;right:6px}
+.corner-b,.corner-b2{position:absolute;font-size:36px;z-index:2}
+.corner-b{bottom:3px;left:6px}.corner-b2{bottom:3px;right:6px}
+.corner-b:before,.corner-b2:before{content:"🌸"}
+.flower{font-size:24px;letter-spacing:6px}
+h1{font-family:'Great Vibes',cursive;font-size:56px;line-height:1.05;color:#d81b60}
+h1 span{color:#7b1fa2}
+h2{font-family:'Amiri',serif;font-size:26px;color:#6a1b9a;margin:8px 0}
+.sub{font-size:12px;letter-spacing:2px;color:#888;text-transform:uppercase}
+.urdu{font-family:'Gulzar',serif;font-size:20px;color:#880e4f;line-height:1.9}
+.ayat{font-family:'Amiri',serif;font-size:25px;line-height:2;color:#0f3d2e;background:#fff;border:2px solid #d4af37;border-radius:16px;padding:16px;margin:10px 0;direction:rtl}
+.trans{font-size:13px;color:#444;line-height:1.7;background:#fffbe6;border:1px dashed #d4af37;border-radius:14px;padding:12px;margin:8px 0;text-align:left}
+.date{background:linear-gradient(45deg,#ff4081,#ff9800);color:#fff;padding:11px 18px;border-radius:30px;display:inline-block;margin:12px 0;font-weight:700;font-size:14px}
+.box{background:#fff;border:2px dashed #ff80ab;border-radius:18px;padding:15px;margin:10px 0}
+.box h3{color:#e91e63;font-size:19px}
+.box p{font-size:14px;line-height:1.8;color:#333}
+.family-box{background:#fff;border:2px solid #d4af37;border-radius:18px;padding:14px;margin:10px 0;text-align:left}
+.family-box h3{text-align:center;color:#7b1fa2;font-size:18px;border-bottom:1px dashed #d4af37;padding-bottom:6px;margin-bottom:8px}
+.family-box p{font-size:14px;line-height:2.1;color:#333;padding:0 6px;border-bottom:1px dotted #eee}
+.family-box b{color:#d81b60;min-width:90px;display:inline-block}
+.loc{display:block;background:linear-gradient(45deg,#7b1fa2,#ff4081);color:#fff !important;text-decoration:none;padding:13px;border-radius:14px;margin-top:10px;font-weight:700}
+.count{display:flex;gap:8px;justify-content:center;margin:14px 0}
+.count div{flex:1;background:linear-gradient(180deg,#7b1fa2,#ff4081);color:#fff;padding:12px 2px;border-radius:14px;font-size:12px}
+.count b{font-size:24px;display:block}
+img{width:100%;border-radius:14px;margin-top:10px;border:3px solid #ff9ec6;object-fit:cover;aspect-ratio:4/3}
+input,textarea{width:100%;padding:12px;border-radius:12px;border:1.5px solid #ffb6c9;margin:6px 0;background:#fff;font-family:'Poppins',sans-serif}
+.btn{width:100%;background:linear-gradient(45deg,#ff4081,#ff9800);color:#fff;border:none;padding:14px;border-radius:30px;font-weight:700;font-size:16px;cursor:pointer}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#1a0530;display:flex;justify-content:space-between;align-items:center;padding:12px 16px;z-index:20}
+.nav button{background:#ffd700;border:none;padding:10px 18px;border-radius:20px;font-weight:700;cursor:pointer}
+.dots{display:flex;gap:5px}
+.dot{width:8px;height:8px;background:#555;border-radius:50%;transition:.3s}
+.dot.active{background:#ffd700;width:20px;border-radius:10px;box-shadow:0 0 10px #ffd700}
+.hint{text-align:center;color:#fff;font-size:11px;padding:5px}
+.lights{display:flex;justify-content:center;gap:8px;padding:6px 0}
+.bulb{width:10px;height:10px;border-radius:50%;animation:blink 1s infinite alternate}
+.bulb:nth-child(1){background:#ff4081}.bulb:nth-child(2){background:#ffd700;animation-delay:.2s}.bulb:nth-child(3){background:#00e676;animation-delay:.4s}.bulb:nth-child(4){background:#40c4ff;animation-delay:.6s}.bulb:nth-child(5){background:#ff9800;animation-delay:.8s}.bulb:nth-child(6){background:#e040fb;animation-delay:1s}
+@keyframes blink{from{opacity:.3}to{opacity:1;box-shadow:0 0 15px currentColor}}
+#fireworks{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:99}
+.flash{position:fixed;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:98;transition:opacity .3s}
+.footer-note{font-size:11px;color:#999;margin-top:12px;line-height:1.6}
 </style>
 </head>
 <body>
+<canvas id="fireworks"></canvas><div class="flash" id="flash"></div>
+<div class="top-bar">ABDUL SAMMAD &nbsp;❤️&nbsp; QAZI</div>
+<div class="lights"><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div><div class="bulb"></div></div>
+<div class="hint">Swipe Karein Ya Next Dabain &nbsp;•&nbsp; Atishbazi Ke Saath 🎆</div>
 
-<div class="hero">
-  <p class="urdu">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
-  <p style="margin-top:10px;letter-spacing:2px;font-size:12px">BISMILLAH HIR RAHMAN NIR RAHEEM</p>
-  <h2 class="gold">✦ The Wedding Of ✦</h2>
-  <h1>Abdul Sammad<br>&<br>Qazi</h1>
-  <div class="date-box">15 . 12 . 2026 &nbsp; | &nbsp; Ahmad Marquee, Muzaffargarh</div>
-  <button class="btn" onclick="document.getElementById('details').scrollIntoView({behavior:'smooth'})">💌 Invitation Kholein</button>
-  <p class="urdu" style="margin-top:20px;color:#f5d67b">دو دلوں کا خوبصورت ملن</p>
+<div class="slider" id="slider"><div class="slides" id="slides">
+
+<!-- PAGE 1 - COVER -->
+<div class="slide"><div class="card"><span class="corner-b"></span><span class="corner-b2"></span>
+<div class="flower">🌸 🌺 🌹 🌺 🌸</div>
+<p class="urdu">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+<p class="sub">Bismillah Hir Rahman Nir Raheem</p>
+<h2>✦ The Wedding Of ✦</h2>
+<h1>Abdul Sammad<br><span>&</span><br>Qazi</h1>
+<p class="urdu">دو دلوں کا خوبصورت ملن</p>
+<div class="date">TUESDAY • 15 DECEMBER 2026</div>
+<p style="font-size:13px;color:#666">Ahmad Marquee, Muzaffargarh</p>
+<div class="flower">🎆 🎇 ✨ 🎇 🎆</div>
+</div></div>
+
+<!-- PAGE 2 - AYAT -->
+<div class="slide"><div class="card"><span class="corner-b"></span><span class="corner-b2"></span>
+<div class="flower">🕌 📖 🕌</div>
+<h2>Nikah — Quran Ki Roshni Mein</h2>
+<div class="ayat">وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِّقَوْمٍ يَتَفَكَّرُونَ</div>
+<p style="font-size:12px;color:#888">Surah Ar-Rum — Ayat 21</p>
+<div class="trans"><b>Urdu Tarjuma:</b><br>“Aur Uski Nishaniyon mein se hai ke Usne tumhare liye tumhi mein se Jore banaye, taake tum un se Sukoon pao, aur Usne tumhare darmiyan Mohabbat aur Rehmat rakh di. Beshak is mein ghaur-o-fikr karne walon ke liye Nishaniyan hain.”</div>
+<div class="trans"><b>English Translation:</b><br>“And among His Signs is that He created for you spouses from among yourselves, so that you may find peace in them, and He placed between you love and mercy.”</div>
+<p class="urdu">اللہ اس جوڑے کو ہمیشہ سلامت رکھے، آمین</p>
+</div></div>
+
+<!-- PAGE 3 - BARAT / WALIMA -->
+<div class="slide"><div class="card"><span class="corner-b"></span><span class="corner-b2"></span>
+<div class="flower">💐 💐 💐</div>
+<h2>Taqreebat Ki Tafseel</h2>
+<div class="box"><h3>🕌 Barat</h3><p><b>Date:</b> Tuesday, 15 December 2026<br><b>Time:</b> 7:00 PM Onwards<br><b>Venue:</b> Ahmad Marquee, Muzaffargarh</p>
+<a class="loc" href="https://maps.google.com/?q=Ahmad+Marquee+Muzaffargarh" target="_blank">📍 Location Dekhein →</a></div>
+<div class="box" style="border-color:#b388ff"><h3 style="color:#7b1fa2">🎉 Walima</h3><p><b>Date:</b> Wednesday, 16 December 2026<br><b>Time:</b> 8:00 PM Onwards<br><b>Venue:</b> Ahmad Marquee, Muzaffargarh</p>
+<a class="loc" style="background:linear-gradient(45deg,#ff9800,#ff4081)" href="https://maps.google.com/?q=Ahmad+Marquee+Muzaffargarh" target="_blank">📍 Location Dekhein →</a></div>
+<p class="footer-note">Barat aur Walima dono taqreebat aik hi venue par hongi.</p>
+</div></div>
+
+<!-- PAGE 4 - COUNTDOWN + GALLERY -->
+<div class="slide"><div class="card"><span class="corner-b"></span><span class="corner-b2"></span>
+<div class="flower">⏳ 💖 ⏳</div>
+<h2>Countdown To The Big Day</h2>
+<div class="count"><div><b id="d">00</b>Days</div><div><b id="h">00</b>Hours</div><div><b id="m">00</b>Mins</div><div><b id="s">00</b>Secs</div></div>
+<h2>🖼️ Yaadgar Lamhat</h2>
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800" alt="Wedding Couple">
+<img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800" alt="Wedding Celebration">
+<p class="footer-note">Apni tasveer lagane ke liye: GitHub par photo upload karein aur is image ka link badal dein.</p>
+</div></div>
+
+<!-- PAGE 5 - KHANDAAN -->
+<div class="slide"><div class="card"><span class="corner-b"></span><span class="corner-b2"></span>
+<div class="flower">👨‍👩‍👧‍👦 🌸 👨‍👩‍👧‍👦</div>
+<h2>Buzurgon Ki Duaon Ke Saaye Mein</h2>
+<p class="urdu">بزرگوں کی دعاؤں کے سائے میں</p>
+
+<div class="family-box">
+<h3>🤵 Dulha Ke Khandaan</h3>
+<p><b>Dada Jan</b> <span>________________</span></p>
+<p><b>Dadi Jan</b> <span>________________</span></p>
+<p><b>Nana Jan</b> <span>________________</span></p>
+<p><b>Nani Jan</b> <span>________________</span></p>
+<p><b>Walid</b> <span>________________</span></p>
+<p><b>Walida</b> <span>________________</span></p>
 </div>
 
-<div class="section">
-  <h2 class="gold" style="font-family:'Amiri',serif;font-size:30px">Countdown</h2>
-  <p style="font-size:13px;opacity:.8">Shadi mein kitna waqt reh gaya?</p>
-  <div class="count">
-    <div><b id="d">00</b>Days</div>
-    <div><b id="h">00</b>Hours</div>
-    <div><b id="m">00</b>Mins</div>
-    <div><b id="s">00</b>Secs</div>
-  </div>
+<div class="family-box">
+<h3>👰 Dulhan Ke Khandaan</h3>
+<p><b>Dada Jan</b> <span>________________</span></p>
+<p><b>Dadi Jan</b> <span>________________</span></p>
+<p><b>Nana Jan</b> <span>________________</span></p>
+<p><b>Nani Jan</b> <span>________________</span></p>
+<p><b>Walid</b> <span>________________</span></p>
+<p><b>Walida</b> <span>________________</span></p>
 </div>
+<p class="footer-note">In buzurgon ki duaon se yeh rishta mubarak hua.</p>
+</div></div>
 
-<div id="details" class="section">
-  <div class="card">
-    <span class="badge">🕌 BARAT</span>
-    <h3>Barat Ki Taqreeb</h3>
-    <p class="urdu">بارات کی خوشیوں بھری شام</p>
-    <p><b>📅 Date:</b> Monday, 15 December 2026</p>
-    <p><b>🕖 Time:</b> 7:00 PM Onwards</p>
-    <p><b>📍 Venue:</b> Ahmad Marquee, Muzaffargarh</p>
-    <a class="loc-btn" href="https://maps.google.com/?q=Ahmad+Marquee+Muzaffargarh" target="_blank">📍 <span>Location Dekhein</span> - Map Kholein →</a>
-  </div>
+<!-- PAGE 6 - DUA -->
+<div class="slide"><div class="card"><span class="corner-b"></span><span class="corner-b2"></span>
+<div class="flower">🤲 🤲 🤲</div>
+<h2>Apni Dua Likhein</h2>
+<p class="urdu">دولہا دلہن کے لیے دعا لکھیں</p>
+<input id="name" placeholder="Apna Naam Likhein">
+<textarea id="msg" rows="3" placeholder="Dulha Dulhan ke liye dua likhein..."></textarea>
+<button class="btn" onclick="addWish()">Dua Bhejein 🤲</button>
+<div id="wishes" style="text-align:left;margin-top:12px;font-size:14px"></div>
+<p style="margin-top:18px;font-size:12px;color:#888;line-height:1.7">Shukriya — Aapki Aamad Hamare Liye Baais-e-Musarrat Hogi.<br><b>Abdul Sammad & Qazi</b></p>
+<div class="flower">🌸 🌺 🌹 🌺 🌸</div>
+</div></div>
 
-  <div class="card">
-    <span class="badge">🎉 WALIMA</span>
-    <h3>Walima Ki Dawat</h3>
-    <p class="urdu">ولیمہ کی پرنور محفل</p>
-    <p><b>📅 Date:</b> Tuesday, 16 December 2026</p>
-    <p><b>🕗 Time:</b> 8:00 PM Onwards</p>
-    <p><b>📍 Venue:</b> Ahmad Marquee, Muzaffargarh</p>
-    <a class="loc-btn" href="https://maps.google.com/?q=Ahmad+Marquee+Muzaffargarh" target="_blank">📍 <span>Location Dekhein</span> - Map Kholein →</a>
-  </div>
+</div></div>
 
-  <div class="card">
-    <h3>🖼️ Gallery</h3>
-    <p>Yaadgar Lamhat</p>
-    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800">
-    <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800">
-  </div>
-
-  <div class="card">
-    <h3>💌 Apni Dua Likhein</h3>
-    <p class="urdu">دولہا دلہن کے لیے دعا لکھیں</p>
-    <input type="text" id="name" placeholder="Apna Naam">
-    <textarea id="msg" placeholder="Dulha Dulhan ke liye dua likhein..."></textarea>
-    <button class="btn" style="width:100%" onclick="addWish()">Dua Bhejein 🤲</button>
-    <div id="wishes" style="margin-top:15px;text-align:left"></div>
-  </div>
+<div class="nav">
+<button onclick="prev()">← Back</button>
+<div class="dots"><div class="dot active"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
+<button onclick="next()">Next → 🎆</button>
 </div>
-
-<div class="footer">Designed with ❤️ | Abdul Sammad & Qazi<br>Shukriya - Aapki Aamad Ka Shukrana</div>
 
 <script>
-const target = new Date("Dec 15, 2026 19:00:00").getTime();
-setInterval(()=>{
-  const now = new Date().getTime();
-  const diff = target - now;
-  document.getElementById("d").innerText = Math.floor(diff/(1000*60*60*24));
-  document.getElementById("h").innerText = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
-  document.getElementById("m").innerText = Math.floor((diff%(1000*60*60))/(1000*60));
-  document.getElementById("s").innerText = Math.floor((diff%(1000*60))/1000);
-},1000);
-function addWish(){
-  const n = document.getElementById("name").value;
-  const m = document.getElementById("msg").value;
-  if(!n || !m) return alert("Naam aur Dua dono likhein");
-  document.getElementById("wishes").innerHTML += `<p><b>${n}:</b> ${m}</p><hr>`;
-  document.getElementById("name").value=""; document.getElementById("msg").value="";
+let cur=0; const total=6;
+const slides=document.getElementById('slides');
+function update(){ slides.style.transform=`translateX(-${cur*100}%)`; document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===cur)); fireEffect(); }
+function next(){ if(cur<total-1) cur++; else cur=0; update(); }
+function prev(){ if(cur>0) cur--; else cur=total-1; update(); }
+let startX=0; const slider=document.getElementById('slider');
+slider.addEventListener('touchstart',e=>{startX=e.touches[0].clientX});
+slider.addEventListener('touchend',e=>{ let endX=e.changedTouches[0].clientX; if(startX-endX>50) next(); if(endX-startX>50) prev(); });
+const canvas=document.getElementById('fireworks'); const ctx=canvas.getContext('2d'); canvas.width=window.innerWidth; canvas.height=window.innerHeight; let particles=[];
+function fireEffect(){
+  const flash=document.getElementById('flash'); flash.style.opacity=0.7; setTimeout(()=>flash.style.opacity=0,150);
+  document.querySelectorAll('.card').forEach(c=>c.classList.add('glow')); setTimeout(()=>document.querySelectorAll('.card').forEach(c=>c.classList.remove('glow')),1200);
+  for(let b=0;b<5;b++){ setTimeout(()=>{ let x=Math.random()*canvas.width, y=Math.random()*canvas.height*0.5+50; let colors=['#ffd700','#ff4081','#00e676','#40c4ff','#ff9800','#e040fb','#ffffff']; for(let i=0;i<70;i++){ let angle=Math.random()*Math.PI*2, speed=Math.random()*6+1; particles.push({x,y,vx:Math.cos(angle)*speed,vy:Math.sin(angle)*speed,life:1,color:colors[Math.floor(Math.random()*colors.length)]}); } },b*180); }
 }
+function animate(){ ctx.clearRect(0,0,canvas.width,canvas.height); particles=particles.filter(p=>p.life>0); particles.forEach(p=>{ p.x+=p.vx; p.y+=p.vy; p.vy+=0.05; p.life-=0.012; ctx.globalAlpha=p.life; ctx.fillStyle=p.color; ctx.beginPath(); ctx.arc(p.x,p.y,3,0,Math.PI*2); ctx.fill(); }); requestAnimationFrame(animate); }
+animate(); setTimeout(fireEffect,500);
+const target=new Date("Dec 15, 2026 19:00:00").getTime();
+setInterval(()=>{ const diff=target-new Date().getTime(); document.getElementById("d").innerText=Math.floor(diff/(1000*60*60*24)); document.getElementById("h").innerText=Math.floor((diff%(1000*60*60*24))/(1000*60*60)); document.getElementById("m").innerText=Math.floor((diff%(1000*60*60))/(1000*60)); document.getElementById("s").innerText=Math.floor((diff%(1000*60))/1000); },1000);
+function addWish(){ const n=document.getElementById("name").value, m=document.getElementById("msg").value; if(!n||!m) return alert("Bara-e-Meherbani Naam aur Dua dono likhein"); document.getElementById("wishes").innerHTML+=`<p><b>${n}:</b> ${m}</p><hr>`; document.getElementById("name").value=""; document.getElementById("msg").value=""; fireEffect(); }
 </script>
 </body>
 </html>
